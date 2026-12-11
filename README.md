@@ -4,7 +4,20 @@ A React + Vite implementation of the Moringa **Plantshop** lab. Plantsy is the
 admin side of a plant store: the styling and layout are provided, and this project
 adds data fetching, form submission, stock status, and search.
 
+This repository is a fork of the official starter:
+[`learn-co-curriculum/react-hooks-plantshop-cr-vite`](https://github.com/learn-co-curriculum/react-hooks-plantshop-cr-vite).
+
 The app talks to a `json-server` backend on **http://localhost:6001**.
+
+## Clone and run
+
+```bash
+git clone https://github.com/asmanmustafa/react-hooks-plantshop.git
+cd react-hooks-plantshop
+npm install
+npm run server   # terminal 1, port 6001
+npm run dev      # terminal 2
+```
 
 ## Features
 
